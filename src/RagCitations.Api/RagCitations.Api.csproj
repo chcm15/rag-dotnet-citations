@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\RagCitations.Core\RagCitations.Core.csproj" />
+  </ItemGroup>
+
+</Project>

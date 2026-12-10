@@ -1,0 +1,20 @@
+# Build
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+
+# Local index (recreated by the ingest command)
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example

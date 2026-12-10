@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RagCitations.Api/RagCitations.Api.csproj" />
+    <Project Path="src/RagCitations.Cli/RagCitations.Cli.csproj" />
+    <Project Path="src/RagCitations.Core/RagCitations.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RagCitations.Tests/RagCitations.Tests.csproj" />
+  </Folder>
+</Solution>

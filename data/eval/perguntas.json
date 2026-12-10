@@ -1,0 +1,31 @@
+{
+  "inScope": [
+    { "question": "Qual é o prazo de empréstimo de livros?", "expectedFile": "03-emprestimos.md" },
+    { "question": "Quantas vezes posso renovar um empréstimo?", "expectedFile": "03-emprestimos.md" },
+    { "question": "Quantos itens posso pegar emprestados ao mesmo tempo?", "expectedFile": "03-emprestimos.md" },
+    { "question": "Posso levar um dicionário para casa?", "expectedFile": "03-emprestimos.md" },
+    { "question": "O que acontece se eu devolver um livro com atraso?", "expectedFile": "04-devolucoes-e-atrasos.md" },
+    { "question": "O que faço se perder um livro emprestado?", "expectedFile": "04-devolucoes-e-atrasos.md" },
+    { "question": "Quais documentos preciso para fazer o cadastro?", "expectedFile": "02-cadastro-de-leitores.md" },
+    { "question": "Criança pode ter carteirinha?", "expectedFile": "02-cadastro-de-leitores.md" },
+    { "question": "Qual é o horário de funcionamento aos sábados?", "expectedFile": "01-sobre-a-biblioteca.md" },
+    { "question": "Como faço para reservar um livro que está emprestado?", "expectedFile": "05-reservas.md" },
+    { "question": "Quanto tempo tenho para retirar uma reserva?", "expectedFile": "05-reservas.md" },
+    { "question": "Como agendar a sala multiuso?", "expectedFile": "06-espacos-e-atividades.md" },
+    { "question": "Quando acontece o clube de leitura?", "expectedFile": "06-espacos-e-atividades.md" },
+    { "question": "Quanto tempo dura uma sessão no computador?", "expectedFile": "06-espacos-e-atividades.md" },
+    { "question": "Que tipo de livro posso doar?", "expectedFile": "07-doacoes-e-voluntariado.md" },
+    { "question": "Qual é a idade mínima para ser voluntário?", "expectedFile": "07-doacoes-e-voluntariado.md" },
+    { "question": "Posso levar meu cachorro para a biblioteca?", "expectedFile": "08-perguntas-frequentes.md" },
+    { "question": "Posso imprimir documentos na biblioteca?", "expectedFile": "08-perguntas-frequentes.md" },
+    { "question": "Posso comer dentro da biblioteca?", "expectedFile": "08-perguntas-frequentes.md" },
+    { "question": "Qual é a senha do wi-fi?", "expectedFile": "08-perguntas-frequentes.md" }
+  ],
+  "outOfScope": [
+    "Qual é a capital da Austrália?",
+    "Como faço para trocar o óleo do carro?",
+    "Qual é a receita de bolo de cenoura?",
+    "Quem pintou o quadro mais famoso do mundo?",
+    "Quanto custa uma passagem de ônibus intermunicipal?"
+  ]
+}
